@@ -38,13 +38,13 @@ body {
     padding: 3rem;
 }
 
-section {
+main {
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-article {
+section {
     display: flex;
     flex-direction: column;
     gap: 5px;
